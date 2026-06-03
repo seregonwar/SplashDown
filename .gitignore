@@ -54,3 +54,6 @@ dkms.conf
 # debug information files
 *.dwo
 /external
+build/.DS_Store
+.DS_Store
+src/psbutton_ps5_datalog.c
